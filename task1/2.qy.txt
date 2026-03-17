@@ -1,0 +1,4 @@
+Variable in python: Variable is storage location used to store data or values.
+ex=1
+x=10
+p0rint("age:",x)
